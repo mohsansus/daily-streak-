@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "772386556559",
+    "project_id": "daily-streak-3a30a",
+    "storage_bucket": "daily-streak-3a30a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:772386556559:android:d98e442567344f4d3a3efa",
+        "android_client_info": {
+          "package_name": "com.novabuild.dailystreak"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "772386556559-2bk7buuqdsq5qr5hg6dcn95humlb6n0n.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.novabuild.dailystreak",
+            "certificate_hash": "374ab9500138e8af6f9d1ff67beba3d9de63c15c"
+          }
+        },
+        {
+          "client_id": "772386556559-386c1b2f3mo853q140ckp5lnuef9ik7e.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWgE9DD_xK5SM1qZLWf1bdLHLvTG0D47s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "772386556559-386c1b2f3mo853q140ckp5lnuef9ik7e.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
